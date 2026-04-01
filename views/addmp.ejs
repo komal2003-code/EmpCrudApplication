@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+    <link rel="stylesheet" href="/style.css">
+    <script type="text/javascript" src="/validation.js"></script>
+</head>
+<body>
+    
+    <br>
+    <div class="container mt-4">
+        <form name="frm" action="/save" method="POST" onsubmit="return submitForm()">
+            <h2 class="mb-3">Add Employee</h2>
+
+            <!-- Name -->
+            <div class="form-group">
+                <input type="text" class="form-control" name="name" id="nId" 
+                       placeholder="Enter Name" onkeyup="validateName(this.value)">
+                <span id="nmsg"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <input type="text" class="form-control" name="email" id="eId" 
+                       placeholder="Enter Email" onkeyup="validateEmail(this.value)">
+                <span id="emsg"></span>
+            </div>
+
+            <!-- Contact -->
+            <div class="form-group">
+                <input type="text" class="form-control" name="contact" id="cId" 
+                       placeholder="Enter Contact" onkeyup="validateContact(this.value)">
+                <span id="cmsg"></span>
+            </div>
+
+            <!-- Submit -->
+            <div class="form-group">
+                <input type="submit" class="btn btn-primary btn-block" value="Add Employee">
+                <p id="h"></p>
+            </div>
+
+            <!-- Server message -->
+            <div class="form-group">
+                <label><%= msg %></label>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

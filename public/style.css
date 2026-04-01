@@ -1,0 +1,409 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+    background: #2c3e50;
+    width: 220px;
+    min-height: 100vh;
+    padding-top: 40px;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: #ecf0f1;
+    padding: 12px 20px;
+    font-size: 16px;
+    transition: background 0.3s, padding-left 0.3s;
+    border-radius: 4px;
+}
+
+ul li a:hover {
+    background: #1abc9c;
+    padding-left: 30px;
+}
+
+
+/* Body styling */
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Container customization */
+.container {
+    max-width: 500px;
+    margin-top: 50px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input fields */
+.form-control {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+/* Focus effect */
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.4);
+}
+
+/* Placeholder text */
+/* Placeholder text */
+.form-control::placeholder {
+    color: #888;
+    font-style: italic;
+}
+
+/* पूरे पेज के लिए बैकग्राउंड और फॉन्ट */
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+/* container को थोड़ा shadow और padding */
+.container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* search box */
+.form-group input {
+  max-width: 400px;
+  margin: 10px auto;
+  border-radius: 20px;
+  padding-left: 15px;
+}
+
+/* table styling */
+.table {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th, 
+.table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* table header */
+.table thead {
+  background-color: #343a40;
+  color: #fff;
+}
+
+/* hover effect for rows */
+.table tbody tr:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+}
+
+/* delete button */
+.btn-danger {
+  border-radius: 20px;
+  padding: 2px 12px;
+}
+
+/* update button */
+.btn-warning {
+  border-radius: 20px;
+  padding: 2px 12px;
+  color: #fff;
+}
+
+
+/* style.css */
+
+/* General body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container styling */
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Form group spacing */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Input styling */
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Input focus effect */
+.form-control:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Button styling */
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Label styling for messages */
+label {
+    color: green;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+}
+
+
+/* Ensure table fits container */
+table {
+    width: 200px;
+    table-layout: fixed; /* Keeps columns aligned */
+}
+
+/* Wrap text in cells if needed */
+td, th {
+    word-wrap: break-word;
+    vertical-align: middle;
+}
+
+/* Button styling */
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+}
+/* style.css */
+
+/* Body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container spacing */
+.container {
+    max-width: 900px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    table-layout: fixed; /* Keeps columns aligned */
+}
+
+th, td {
+    text-align: center;
+    vertical-align: middle;
+    word-wrap: break-word; /* Wrap long content */
+}
+
+/* Buttons inside table */
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 0.85rem;
+}
+
+/* Search input spacing */
+#searchInput {
+    margin-bottom: 15px;
+}
+
+/* Responsive table for smaller screens */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 15px;
+        border: 1px solid #dee2e6;
+        border-radius: 5px;
+        padding: 10px;
+    }
+
+    tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 10px;
+        text-align: left;
+        border: none;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    tbody td:last-child {
+        border-bottom: none;
+    }
+
+    tbody td:before {
+        content: attr(data-label);
+        font-weight: bold;
+    }
+}
+/* -------------------- General -------------------- */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container spacing */
+.container {
+    max-width: 800px;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-top: 40px;
+}
+
+/* -------------------- Navbar -------------------- */
+.navbar {
+    margin-bottom: 20px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #fff !important;
+}
+
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #ffd700 !important;
+}
+
+/* -------------------- Forms -------------------- */
+.form-group input.form-control {
+    padding: 10px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s;
+}
+
+.form-group input.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+input.btn-primary {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* -------------------- Table -------------------- */
+table.table {
+    margin-top: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+table.table th,
+table.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+table.table th {
+    background-color: #007bff;
+    color: #fff;
+}
+
+table.table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table.table tr:hover {
+    background-color: #e6f0ff;
+    transition: background-color 0.3s;
+}
+
+/* -------------------- Validation messages -------------------- */
+span#nmsg, span#emsg, span#cmsg {
+    font-size: 0.9em;
+    font-weight: 500;
+    color: red;
+    display: block;
+    margin-top: 3px;
+}
+
+p#h {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* -------------------- Buttons -------------------- */
+.btn-danger, .btn-warning {
+    padding: 4px 10px;
+    font-size: 0.85em;
+    border-radius: 4px;
+}
+
+/* -------------------- Responsive -------------------- */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px 20px;
+    }
+
+    table.table {
+        font-size: 0.9em;
+    }
+
+    input.btn-primary {
+        font-size: 14px;
+    }
+}
